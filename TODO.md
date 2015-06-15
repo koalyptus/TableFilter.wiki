@@ -3,6 +3,7 @@
 
 ## Testing
 - Investigate how to move tests into Travis CI testing platform to perform tests on code pushes
+- Switch to Karma/Jasmine
 
 ## Styling
 - Remove font-family definitions in themes to let font inherit from the web application/site
