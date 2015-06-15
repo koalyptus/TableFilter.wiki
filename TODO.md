@@ -10,9 +10,9 @@
 - Re-style popup filters with some cleaner style
 - Investigate how to switch to a CSS preprocessing workflow with SASS or similar
 
-## ARCHITECTURE
+## Architecture
 - Reduce components coupling by using custom events
 
-## CODE
+## Code
 - Allow TableFilter initialisation with a TABLE DOM element
 - Refactor current persistence using localStorage or cookie
