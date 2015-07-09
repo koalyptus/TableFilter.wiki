@@ -16,6 +16,7 @@
 ## Code
 - Allow TableFilter initialisation with a TABLE DOM element
 - Refactor current persistence using localStorage or cookie
+- Make the ``rows_always_visible`` option work when pagination is enabled
 
 ## Demos
 - Add demos featuring the advancedGrid extension
