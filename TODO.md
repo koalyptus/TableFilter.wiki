@@ -20,3 +20,6 @@
 
 ## Demos
 - Add demos featuring the advancedGrid extension
+
+## Documentation
+- Add an automatic documentation generator
