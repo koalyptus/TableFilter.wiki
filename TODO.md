@@ -2,7 +2,7 @@
 - Investigate and remove Webpack build warnings
 
 ## Testing
-- Investigate how to move tests into Travis CI testing platform to perform tests on code pushes
+- ~~Investigate how to move tests into Travis CI testing platform to perform tests on code pushes~~
 - Switch to Karma/Jasmine
 
 ## Styling
