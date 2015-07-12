@@ -16,6 +16,9 @@
 ## Code
 - Allow TableFilter initialisation with a TABLE DOM element
 - Refactor current persistence using localStorage or cookie
+
+## Known limitations/bugs
+- Fix integration with ``ezEditTable`` library (``enter`` key event hijacked by ezEditTable)
 - Make the ``rows_always_visible`` option work when pagination is enabled
 
 ## Demos
