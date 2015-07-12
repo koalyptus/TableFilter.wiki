@@ -3,7 +3,10 @@
 
 ## Testing
 - ~~Investigate how to move tests into Travis CI testing platform to perform tests on code pushes~~
-- Switch to Karma/Jasmine
+- Switch to Karma/Jasmine?
+
+## Package manager
+- Evaluate overhead of making it available on ``npm``, ``bower`` and alikes
 
 ## Styling
 - ~~Remove font-family definitions in themes to let font inherit from the web application/site~~
