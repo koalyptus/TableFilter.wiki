@@ -25,6 +25,7 @@
 - ~~Fix page selection via drop-down selector~~
 - ~~Fix integration with ``ezEditTable`` library (``enter`` key event hijacked by ezEditTable)~~
 - Make the ``rows_always_visible`` option work when pagination is enabled
+- Fix ``getTableData`` and ``getFilteredData`` public methods when ``grid_layout`` is on
 
 ## Demos
 - Add demos featuring the advancedGrid extension
