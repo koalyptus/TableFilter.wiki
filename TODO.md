@@ -5,7 +5,7 @@
 ## Styling
 - ~~Remove font-family definitions in themes to let font inherit from the web application/site~~
 - Re-style popup filters with cleaner styles
-- Investigate how to switch to a CSS pre-processing workflow with SASS or similar
+- ~~Investigate how to switch to a CSS pre-processing workflow with SASS or similar~~
 
 ## Architecture
 - Reduce components coupling by using custom events
