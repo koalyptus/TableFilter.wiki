@@ -21,6 +21,7 @@
 - Evaluate overhead of making it available on ``npm``, ``bower`` and alikes
 
 ## Known limitations/bugs
+- Fix single filter search
 - Clear button does not enable previously greyed out options when ``linked_filters`` is on
 - ~~Fix search yielding no results when pagination is on~~
 - ~~Fix page selection via drop-down selector~~
