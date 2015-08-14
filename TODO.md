@@ -23,7 +23,7 @@
 ## Known limitations/bugs
 - ~~Fix single filter search~~
 - Clear button does not enable previously greyed out options when ``linked_filters`` is on
-- Fix ezEditTable selected cell in grid-layout mode
+- ~~Fix ezEditTable selected cell in grid-layout mode~~
 - ~~Fix search yielding no results when pagination is on~~
 - ~~Fix page selection via drop-down selector~~
 - ~~Fix integration with ``ezEditTable`` library (``enter`` key event hijacked by ezEditTable)~~
