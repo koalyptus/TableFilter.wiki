@@ -19,7 +19,8 @@
 
 ## Package manager
 - Evaluate overhead of making it available on ``npm``, ``bower`` and alikes
-
+## Website
+- Create a GitHub hosted project website with examples
 ## Known limitations/bugs
 - ~~Fix single filter search~~
 - Clear button does not enable previously greyed out options when ``linked_filters`` is on
