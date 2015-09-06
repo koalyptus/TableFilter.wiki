@@ -7,6 +7,7 @@
 
 ## Styling
 - ~~Remove font-family definitions in themes to let font inherit from the web application/site~~
+- Fix box-sizing for a elements in toolbar
 - Re-style popup filters with cleaner styles
 - ~~Investigate how to switch to a CSS pre-processing workflow with SASS or similar~~
 
