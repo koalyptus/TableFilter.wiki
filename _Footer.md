@@ -1,1 +1,1 @@
-[Website](https://koalyptus.github.io/koalyptus/TableFilter)
+[Website](https://koalyptus.github.io/TableFilter)
