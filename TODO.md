@@ -25,6 +25,9 @@
 ## Package manager
 - Evaluate overhead of making it available on ``npm``, ``bower`` and alikes
 
+## Feature requests
+- Make the ``exact_match`` option applicable to filters on a per column basis instead of a global setting affecting all column filters: [issue #34](https://github.com/koalyptus/TableFilter/issues/34)
+
 ## Known limitations/bugs
 - ~~Fix single filter search~~
 - Clear button does not enable previously greyed out options when ``linked_filters`` is on
