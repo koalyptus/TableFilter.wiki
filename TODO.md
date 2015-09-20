@@ -1,5 +1,5 @@
 ## Website
-- Create a GitHub hosted project website with examples
+- ~~Create a GitHub hosted project website with examples~~
 
 ## Refactoring
 - Allow TableFilter initialisation with a TABLE DOM element
