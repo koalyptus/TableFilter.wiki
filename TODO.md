@@ -4,7 +4,7 @@
 ## Refactoring/improvements
 - Allow TableFilter initialisation with a TABLE DOM element
 - Refactor current persistence using localStorage or cookie
-- Rename ``fill_slc_on_demand`` configuration option ``load_filters_on_demand`` 
+- ~~Rename ``fill_slc_on_demand`` configuration option ``load_filters_on_demand``~~ 
 
 ## Styling
 - ~~Remove font-family definitions in themes to let font inherit from the web application/site~~
