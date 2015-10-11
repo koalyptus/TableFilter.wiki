@@ -31,7 +31,7 @@
 
 ## Known limitations/bugs
 - Clear button does not enable previously greyed out options when ``linked_filters`` is on
-- ``None`` filter type for a column should not show pop-up filter indicator when ``popup_filters`` is on
+- ~~``None`` filter type for a column should not show pop-up filter indicator when ``popup_filters`` is on~~
 - ~~Fix single filter search~~
 - ~~Fix ezEditTable selected cell in grid-layout mode~~
 - ~~Fix search yielding no results when pagination is on~~
