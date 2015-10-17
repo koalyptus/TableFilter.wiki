@@ -24,7 +24,7 @@
 - Switch to Karma/Jasmine?
 
 ## Package manager
-- Evaluate overhead of making it available on ``npm``, ``bower`` and alikes
+- Evaluate overhead of making it available on ~~``npm``,~~ ``bower`` and alikes
 
 ## Feature requests
 - ~~Make the ``exact_match`` option applicable to filters on a per column basis instead of a global setting affecting all column filters: [issue #34](https://github.com/koalyptus/TableFilter/issues/34)~~
