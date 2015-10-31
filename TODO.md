@@ -2,7 +2,7 @@
 - ~~Create a GitHub hosted project website with examples~~
 
 ## Refactoring/improvements
-- Allow TableFilter initialisation with a TABLE DOM element
+- ~~Allow TableFilter initialisation with a TABLE DOM element~~
 - Refactor current persistence using localStorage or cookie
 - ~~Rename ``fill_slc_on_demand`` configuration option ``load_filters_on_demand``~~ 
 
