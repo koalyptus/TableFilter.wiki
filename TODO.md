@@ -14,7 +14,7 @@
 - ~~Investigate how to switch to a CSS pre-processing workflow with SASS or similar~~
 
 ## Architecture
-- Reduce components coupling by using custom events
+- ~~Reduce components coupling by using custom events~~
 
 ## Build
 - Investigate and remove Webpack build warnings
