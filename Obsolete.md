@@ -1,5 +1,5 @@
 # Starting from v0.3.0
-In this release the `col_number_format` and `col_date_type` options are merge in a single `col_types` option defining the type of each column.
+In this release the `col_number_format` and `col_date_type` options are merged in a single `col_types` option defining the type of each column.
 
 # Starting from v0.2.16
 In this release the legacy cookie based persistence implementation has been removed, as a result the following configuration options will no longer be supported:
