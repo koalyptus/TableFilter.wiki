@@ -1,3 +1,6 @@
+# Starting from v0.4.16
+Starting from this version, the `display_all_text` option is renamed to `clear_filter_text`.
+
 # Starting from v0.3.0
 From this release on `col_number_format` and `col_date_type` are merged in a single `col_types` option defining the data type for each column. Also note the following option is no longer supported:
 - `default_date_type` (now replaced by `locale`)
