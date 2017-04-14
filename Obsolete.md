@@ -1,5 +1,5 @@
 # Starting from v0.5.0
-Starting from this release, `custom_cell_data` and `custom_cell_data_cols` options are merged in the `cell_parser` option therefore no longer supported.
+Starting from this release, `custom_cell_data` and `custom_cell_data_cols` options are merged in the `cell_parser` option, as a result they are no longer supported.
 
 # Starting from v0.4.16
 Starting from this version, the `display_all_text` option is renamed to `clear_filter_text`.
