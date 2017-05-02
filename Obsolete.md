@@ -1,3 +1,6 @@
+# Starting from v0.5.8
+From this version on, the `active_columns_css_class`, `on_before_active_column` and `on_after_active_column` become part of the `mark_active_columns` property, respectively: `mark_active_columns.header_css_class`, `mark_active_columns.on_before_active_column` and `mark_active_columns.on_after_active_column`.
+
 # Starting from v0.5.0
 Starting from this release, `custom_cell_data` and `custom_cell_data_cols` options are merged in the `cell_parser` option, as a result they are no longer supported.
 
