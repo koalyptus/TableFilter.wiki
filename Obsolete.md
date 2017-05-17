@@ -1,4 +1,4 @@
-# From 0.5.15 on
+# From v0.5.15 on
 The `status_bar` configuration option includes the following properties:
 - `target_id`
 - `text`
