@@ -1,3 +1,20 @@
+# From v0.5.16 on
+The `loader` configuration option includes the following properties:
+- `target_id`
+- `text`
+- `html`
+- `css_class`
+- `on_before_show_msg`
+- `on_after_show_msg`
+
+As a result, the following configuration options are no longer supported:
+- `loader_target_id`
+- `loader_text`
+- `loader_html`
+- `loader_css_class`
+- `on_before_show_msg`
+- `on_after_show_msg`
+
 # From v0.5.15 on
 The `status_bar` configuration option includes the following properties:
 - `target_id`
