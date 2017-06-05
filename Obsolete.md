@@ -1,3 +1,28 @@
+# From v0.5.20 on
+The `grid_layout` configuration option now includes the following properties:
+- `width`
+- `height`
+- `cont_css_class`
+- `tbl_cont_css_class`
+- `tbl_head_css_class`
+- `inf_grid_css_class`
+- `headers_row_index`
+- `filters`
+- `default_col_width`
+- `no_headers`
+
+As a result, the following configuration options are no longer supported:
+- `grid_width`
+- `grid_height`
+- `grid_cont_css_class`
+- `grid_tbl_cont_css_class`
+- `grid_tblHead_cont_css_class`
+- `grid_inf_grid_css_class`
+- `grid_headers_row_index`
+- `grid_enable_default_filters`
+- `grid_default_col_width`
+- `grid_no_headers`
+
 # From v0.5.19 on
 The `popup_filters` configuration option now includes the following properties:
 - `close_on_filtering`
