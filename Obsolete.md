@@ -1,3 +1,48 @@
+# From v0.5.21 on
+The `paging` configuration option now includes the following properties:
+- `length`
+- `target_id`
+- `results_per_page`
+- `results_per_page_target_id`
+- `btns`
+- `page_selector_type`
+- `btn_next_page_text`
+- `btn_prev_page_text`
+- `btn_last_page_text`
+- `btn_first_page_text`
+- `btn_next_page_html`
+- `btn_prev_page_html`
+- `btn_first_page_html`
+- `page_text`
+- `of_text`
+- `slc_css_class`
+- `results_slc_css_class`
+- `results_span_css_class`
+- `btn_css_class`
+- `nb_pages_css_class`
+
+As a result, the following configuration options are no longer supported:
+- `paging_length`
+- `paging_target_id`
+- `results_per_page`
+- `results_per_page_target_id`
+- `paging_btns`
+- `page_selector_type`
+- `btn_next_page_text`
+- `btn_prev_page_text`
+- `btn_last_page_text`
+- `btn_first_page_text`
+- `btn_next_page_html`
+- `btn_prev_page_html`
+- `btn_first_page_html`
+- `page_text`
+- `of_text`
+- `paging_slc_css_class`
+- `results_slc_css_class`
+- `results_span_css_class`
+- `paging_btn_css_class`
+- `nb_pages_css_class`
+
 # From v0.5.20 on
 The `grid_layout` configuration option now includes the following properties:
 - `width`
