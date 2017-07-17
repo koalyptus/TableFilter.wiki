@@ -1,3 +1,6 @@
+# From v0.5.30 on
+The `external_flt_grid` flag is no longer supported
+
 # From v0.5.21 on
 The `paging` configuration option now includes the following properties:
 - `length`
