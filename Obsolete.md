@@ -4,7 +4,9 @@ The following properties
 - `left_div_css_class`
 - `right_div_css_class`
 - `middle_div_css_class`
+
 are deprecated in favor of:
+
 ```javascript
 toolbar: {
   container_css_class: 'value',
