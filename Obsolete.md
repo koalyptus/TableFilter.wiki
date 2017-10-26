@@ -1,3 +1,6 @@
+# From v0.6.0 on
+The `rows_always_visible` property is depracated in favor of `exclude_rows`
+
 # From v0.5.43 on
 The following properties
 - `inf_div_css_class`
