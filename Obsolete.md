@@ -1,3 +1,12 @@
+# From v0.6.10 on
+- `single_filter` configuration option can accept a boolean or a literal object:
+```javascript
+single_filter: {
+  exclude_cols: [2, 5]
+}
+```
+- `external_flt_grid_ids` is depracated in favor of `external_flt_ids`
+
 # From v0.6.8 on
 The following properties
 - `btn_reset`
