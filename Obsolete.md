@@ -1,3 +1,12 @@
+# From v0.6.17 on
+`auto_filter` configration option now accepts a boolean or a literal object:
+```javascript
+auto_filter: {
+  delay: 250
+}
+```
+As a result, `auto_filter_delay` option is no longer supported 
+
 # From v0.6.11 on
 - `single_flt_css_class` configuration option is deprecated in favor of:
 ```javascript
