@@ -1,1 +1,1 @@
-[Website](https://koalyptus.github.io/TableFilter) | [Examples](http://koalyptus.github.io/TableFilter/examples) | [Es6 documentation](http://koalyptus.github.io/TableFilter/docs)
+[Website](https://www.tablefilter.com) | [Examples](https://www.tablefilter.com/examples) | [Es6 documentation](https://www.tablefilter.com/docs)
